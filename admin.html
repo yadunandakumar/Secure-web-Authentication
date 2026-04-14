@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">👑 Admin Panel</h1>
+<script>
+if (localStorage.getItem("isLoggedIn") !== "true") {
+  window.location.href = "login.html";
+}
+</script>
+<div class="admin-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+    <input type="text" id="search" placeholder="Search user..." />
+    <tbody id="user-table"></tbody>
+  </table>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - SecureAuth</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="dashboard-page">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">SecureAuth</div>
+    <button onclick="logout()" class="btn-primary">Logout</button>
+  </nav>
+
+  <!-- MAIN -->
+  <section class="dashboard">
+
+    <h1 id="welcome-text"></h1>
+    <p>Your authentication system is running securely.</p>
+
+    <div class="dashboard-cards">
+
+      <div class="card">
+        <h3>Active Users</h3>
+        <p id="active-users"></p>
+      </div>
+
+      <div class="card">
+        <h3>Failed Logins</h3>
+        <p id="failed-logins"></p>
+      </div>
+
+      <div class="card">
+        <h3>Security Alerts</h3>
+        <p id="alerts"></p>
+      </div>
+
+    </div>
+    <div class="charts-container">
+
+  <canvas id="usersChart"></canvas>
+
+  <canvas id="loginChart"></canvas>
+
+</div>
+    <div class="activity-log">
+         <h2>Recent Activity</h2>
+             <ul id="activity-list"></ul>
+    </div>
+    <p id="session-info"></p>
+  </section>
+
+  <button id="admin-btn" style="display:none;">Admin Panel</button>
+  
+
+  <script src="js/script.js"></script>
+  <script>// Check login status
+if (localStorage.getItem("isLoggedIn") !== "true") {
+  window.location.href = "login.html";
+}</script>
+</body>
+</html>

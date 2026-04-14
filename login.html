@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+<div class="auth-container">
+  <h2>Welcome Back 👋</h2>
+  <p>Login to continue secure access</p>
+
+  <input type="email" placeholder="Email">
+<div class="password-box">
+  <input type="password" id="password" placeholder="Password">
+  <p id="error-msg" class="error"></p>
+  <span class="toggle-password" onclick="togglePassword()">👁️</span>
+</div>
+<button class="btn-primary" onclick="handleLogin()">Login</button>
+
+  <p class="switch">
+    Don't have an account? <a href="signup.html">Sign up</a>
+  </p>
+</div>
+<div id="popup" class="popup">Login Successful 🎉</div>
+<script src="js/script.js"></script>
+</body>
+</html>
